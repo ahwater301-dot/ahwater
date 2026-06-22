@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,450&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  /* Sophisticated Dark Brand Colors */
+  --color-prestige-gold: #c5a059;
+  --color-prestige-gold-light: #dfba74;
+  --color-safe-base: #10b981;
+  --color-safe-light: #34d399;
+  --color-risky-base: #ef4444;
+  --color-risky-light: #f87171;
+  --color-accent-blue: #3b82f6;
+  --color-bg-dark: #050505;
+  --color-bg-card: #0f0f0f;
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-dark);
+  color: #e0e0e0;
+  overflow-x: hidden;
+}
+
+/* Custom Slide Transitions and Animations */
+.slide-shadow {
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.7);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.2);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.4);
+}
+

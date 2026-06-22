@@ -1,0 +1,8 @@
+{
+  "name": "2026 Macroeconomic Wealth Strategy Slides",
+  "description": "Interactive slides presenting the 2026 macroeconomic wealth trends and asset allocation strategies with sleek charts and animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
